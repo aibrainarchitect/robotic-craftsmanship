@@ -4,10 +4,10 @@
 
 When pressing a seam, a dressmaker uses both hands. One guides the iron while the other keeps the fabric aligned and moves out of the iron’s path. This project studies how to reproduce that coordination on a dual-arm robot.
 
-[![Simulated seam pressing with the supporting hand and iron shown in close-up](media/ironing.gif)](media/seam.mp4)
+[![Simulated seam pressing with the supporting hand and iron shown in close-up](media/fingertip-press.gif)](media/seam.mp4)
 
 **[Watch the full seam-pressing simulation · 29 s](media/seam.mp4)**  
-Watch the left thumb as the iron advances. The fingers hold the fabric near the seam while the thumb stays clear of the iron.
+Watch the supporting fingers take turns pressing the fabric along the seam as the iron advances.
 
 ## From a demonstration to a robot motion
 
