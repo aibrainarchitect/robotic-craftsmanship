@@ -31,6 +31,14 @@ The project began with recording a master dressmaker at work on a dress. I focus
 
 The v17 simulation uses assisted iron motion and a simplified contact surface. The footage illustrates coordinated motion in simulation. Autonomous execution and physical crease quality still require hardware validation.
 
+## DEUX bimanual simulation variant
+
+A separate **DEUX dual-arm** ironing simulation has also been recorded, as an additional embodiment of the fabric-support and iron-motion coordination study. This is a simulation recording, not evidence of autonomous real-world execution or validated pressing quality.
+
+**[Open the 1-second DEUX upload verification clip](media/deux_upload_test_1s.mp4)** — this is a short technical transfer test, **not** the complete ~29-second DEUX recording. The full recording will be linked here once the original MP4 has actually been committed.
+
+This DEUX study is listed separately from the Galaxea R1 Pro / Wuji Hand 2 / Newton VBD footage above to avoid conflating the two robot setups.
+
 ## Next experiments
 
 - Annotate first contact, supporting-hand repositioning and release in the human demonstration.
